@@ -1,4 +1,5 @@
 "#feels" has three public endpoints:
+
 1. Positive trend: "http://hashtagfeels-92395643.us-east-1.elb.amazonaws.com/positive"
 2. Negative trend: "http://hashtagfeels-92395643.us-east-1.elb.amazonaws.com/negative"
 3. All trends: "http://hashtagfeels-92395643.us-east-1.elb.amazonaws.com/"
