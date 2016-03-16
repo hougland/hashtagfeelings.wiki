@@ -15,6 +15,7 @@ The first two endpoints return one random trend object whose sentiment matches t
 }
 
 The third endpoint returns an array of trend objects in the same structure:
+
 [
 {
 "name": "",
