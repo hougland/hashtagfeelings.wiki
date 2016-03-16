@@ -4,7 +4,10 @@ The #feels API has three public endpoints:
 2. Negative trend: "http://hashtagfeels-92395643.us-east-1.elb.amazonaws.com/negative"
 3. All trends: "http://hashtagfeels-92395643.us-east-1.elb.amazonaws.com/"
 
-Each returns JSON data.
+Each returns JSON data from the database. The database contains roughly 10 recent positive and negative trending topics.
+
+***
+
 
 The first two endpoints return one random trend object whose sentiment matches the endpoint's name, in the following structure:
 
